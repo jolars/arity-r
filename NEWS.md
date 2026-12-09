@@ -1,3 +1,9 @@
+# arity 0.2.1
+
+## Bug fixes
+
+- link Windows synchronization library ([`b107a20`](https://github.com/jolars/arity-r/commit/b107a202e3a0f70f8112057933a14f13169cc355)), refs [#8](https://github.com/jolars/arity-r/issues/8)
+
 # arity 0.2.0
 
 ## Features
