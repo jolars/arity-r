@@ -4,13 +4,4 @@
   "enabledManagers": ["github-actions", "cargo"],
   "includePaths": [".github/**", "src/rust/Cargo.toml"],
   "gitIgnoredAuthors": ["41898282+github-actions[bot]@users.noreply.github.com"],
-  "packageRules": [
-    {
-      "matchManagers": ["cargo"],
-      "automerge": false,
-      "assignees": ["jolars"],
-      "schedule": ["* * 1 * *"],
-      "prBodyNotes": ["The Vendor Rust dependencies workflow adds the offline archive to this PR."]
-    }
-  ]
 }
