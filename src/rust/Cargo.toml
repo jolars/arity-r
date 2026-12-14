@@ -18,7 +18,7 @@ bench = false
 arity-formatter = "=0.9.1"
 extendr-api = { version = "0.9", features = ["result_condition"] }
 serde = { version = "1", features = ["derive"] }
-toml = { version = "0.9", default-features = false, features = ["std", "parse", "serde"] }
+toml = { version = "1.0", default-features = false, features = ["std", "parse", "serde"] }
 
 [profile.release]
 lto = true
