@@ -12,8 +12,13 @@ tasks:
   vendor-pkgs:
     desc: Re-vendor Rust dependencies for offline package builds
     cmds:
-      - rm -rf src/.cargo src/vendor src/rust/vendor src/rust/vendor.tar.xz
       - cargo generate-lockfile --manifest-path src/rust/Cargo.toml
+      - task: vendor-locked
+
+  vendor-locked:
+    desc: Re-vendor Rust dependencies from the existing lockfile
+    cmds:
+      - rm -rf src/.cargo src/vendor src/rust/vendor
       - cargo vendor --locked --manifest-path src/rust/Cargo.toml src/rust/vendor
       - >-
         find src/rust/vendor -type f -name AGENTS.md
