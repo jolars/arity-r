@@ -41,9 +41,9 @@ impl Default for FormatConfig {
     fn default() -> Self {
         let style = FormatStyle::default();
         Self {
-            line_width: style.line_width as i32,
-            indent_width: style.indent_width as i32,
-            line_ending: match style.line_ending {
+            line_width: style.line_width() as i32,
+            indent_width: style.indent_width() as i32,
+            line_ending: match style.line_ending() {
                 LineEnding::Auto => "auto",
                 LineEnding::Lf => "lf",
                 LineEnding::Crlf => "crlf",

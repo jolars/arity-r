@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "arity-formatter"
-version = "0.9.1"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5ef65a2dd4f90d473c4bfce9a9fbbe7fd5ca8ac8b742867275dc4a1dfc773b53"
+checksum = "bf5d6efa1c487669ec05b717a7a79dedc2cc321501f245f6a15704a28cfe3140"
 dependencies = [
  "arity-parser",
  "rowan",
@@ -14,9 +14,9 @@ dependencies = [
 
 [[package]]
 name = "arity-parser"
-version = "0.9.0"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec18e0123bafcadfce5394ead28a7a430d6b268d8944191a5254a146a855c434"
+checksum = "4bf97e710ada42125b1ed2dede7305284fd7a1ab395601e834a19b1afc6c0cd8"
 dependencies = [
  "rowan",
  "serde",

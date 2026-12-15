@@ -40,12 +40,10 @@ fn format_source(
     roxygen_markdown: bool,
     verify: bool,
 ) -> extendr_api::Result<String> {
-    let style = FormatStyle {
-        line_width: parse_width(line_width, "line_width")?,
-        indent_width: parse_width(indent_width, "indent_width")?,
-        line_ending: parse_line_ending(line_ending)?,
-        ..FormatStyle::default()
-    };
+    let style = FormatStyle::default()
+        .with_line_width(parse_width(line_width, "line_width")?)
+        .with_indent_width(parse_width(indent_width, "indent_width")?)
+        .with_line_ending(parse_line_ending(line_ending)?);
     let options = ParseOptions::default().with_roxygen_markdown_default(roxygen_markdown);
 
     if verify {
