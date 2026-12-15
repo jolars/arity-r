@@ -15,7 +15,7 @@ path = "document.rs"
 bench = false
 
 [dependencies]
-arity-formatter = "=0.9.1"
+arity-formatter = "=1.0.0"
 extendr-api = { version = "0.9", features = ["result_condition"] }
 serde = { version = "1", features = ["derive"] }
 toml = { version = "1.0", default-features = false, features = ["std", "parse", "serde"] }
