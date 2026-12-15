@@ -1,3 +1,11 @@
+# arity 0.2.1
+
+## Bug fixes
+
+- **deps:** update `arity-formatter` to v1 ([`a773893`](https://github.com/jolars/arity-r/commit/a7738936e7c884e75eaa8105ae29939a3f7da73d))
+- **deps:** update rust crate toml to v1 (#13) ([`a4ff80b`](https://github.com/jolars/arity-r/commit/a4ff80b282cd7b6603366e63dc927159b28e8113))
+- link Windows synchronization library ([`b107a20`](https://github.com/jolars/arity-r/commit/b107a202e3a0f70f8112057933a14f13169cc355)), refs [#8](https://github.com/jolars/arity-r/issues/8)
+
 # arity 0.2.0
 
 ## Features
